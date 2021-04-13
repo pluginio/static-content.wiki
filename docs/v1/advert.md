@@ -11,7 +11,7 @@ author: Gary Paluk
 api.advert.showBanner(): void
 ```
 
-![alt](../images/api_advert_banner.gif)
+![alt](https://github.com/pluginio/static-content/blob/main/docs/v1/images/api_advert_banner.gif?raw=true)
 
 A banner advert as displayed by this particular image...
 
